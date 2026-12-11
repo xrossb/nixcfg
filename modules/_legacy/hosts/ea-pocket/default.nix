@@ -25,6 +25,7 @@
     ../modules/openssh
     ../modules/pipewire
     ../modules/printing
+    ../modules/resolved
     ../modules/stylix
     ../modules/tailscale
     ../modules/wireless

@@ -23,6 +23,7 @@
     ../modules/openssh
     ../modules/pipewire
     ../modules/printing
+    ../modules/resolved
     ../modules/secure-boot
     ../modules/stylix
     ../modules/tailscale

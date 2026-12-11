@@ -27,6 +27,7 @@
     ../modules/docker
     ../modules/printing
     ../modules/r2modman
+    ../modules/resolved
     ../modules/secure-boot
     ../modules/stylix
     ../modules/tailscale
