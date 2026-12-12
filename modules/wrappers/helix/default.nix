@@ -1,5 +1,6 @@
 {lib, ...}: {
   flake.wrappers.helix = {
+    config,
     pkgs,
     wlib,
     ...
@@ -18,6 +19,7 @@
     };
   in {
     imports = [wlib.wrapperModules.helix];
+    package = pkgs.steelix;
 
     runtimePkgs = with pkgs; [
       # html, css, json, eslint
@@ -40,6 +42,12 @@
       taplo
       tombi
     ];
+
+    buildCommand.addSteelScripts = ''
+      mkdir -p "${config.generatedConfig.placeholder}/helix"
+      cp ${./helix.scm} "${config.generatedConfig.placeholder}/helix/helix.scm"
+      cp ${./init.scm} "${config.generatedConfig.placeholder}/helix/init.scm"
+    '';
 
     settings = {
       theme = "github_dark";
