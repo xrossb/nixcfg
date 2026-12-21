@@ -3,7 +3,7 @@
   inputs,
   ...
 }: {
-  flake.wrappers.helixsteel = {
+  flake.modules.wrapper.helixsteel = {
     config,
     pkgs,
     ...

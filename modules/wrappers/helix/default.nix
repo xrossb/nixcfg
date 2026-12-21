@@ -23,7 +23,7 @@
   in {
     imports = [
       wlib.wrapperModules.helix
-      self.wrapperModules.helixsteel
+      self.modules.wrapper.helixsteel
     ];
 
     package = pkgs.steelix;

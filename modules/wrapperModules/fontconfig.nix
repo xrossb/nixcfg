@@ -1,5 +1,5 @@
 {lib, ...}: {
-  flake.wrappers.fontconfig = {
+  flake.modules.wrapper.fontconfig = {
     config,
     pkgs,
     ...

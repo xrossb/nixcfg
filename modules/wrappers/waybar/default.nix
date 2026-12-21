@@ -46,7 +46,7 @@
   in {
     imports = [
       wlib.wrapperModules.waybar
-      self.wrapperModules.fontconfig
+      self.modules.wrapper.fontconfig
     ];
 
     fontPackages = with pkgs; [
