@@ -32,6 +32,10 @@
       url = "github:nix-community/stylix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    tuigreet = {
+      url = "github:tuigreet/tuigreet";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     winton = {
       url = "github:xrossb/winton";
       inputs.nixpkgs.follows = "nixpkgs";
